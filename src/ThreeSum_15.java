@@ -32,6 +32,6 @@ public class ThreeSum_15 {
     public static void main(String[] args) {
         ThreeSum_15 obj = new ThreeSum_15();
         List<List<Integer>> ans = obj.threeSum(new int[]{2, -3, 0, -2, -5, -5, -4, 1, 2, -2, 2, 0, 2, -4, 5, 5, -10});
-
+        System.out.println(ans);
     }
 }

@@ -16,6 +16,6 @@ public class TwoSum_1 {
         public static void main(String[] args) {
             TwoSum_1 twoSum = new TwoSum_1();
             int[] res = twoSum.twoSum(new int[]{3, 2, 4}, 6);
-            System.out.println(Arrays.toString(res)); // ✅ 输出: [1, 2]
+            System.out.println(Arrays.toString(res));
         }
 }
